@@ -1,0 +1,6 @@
+python-dotenv
+sounddevice
+numpy
+pandas
+faster-whisper
+deepgram-sdk
